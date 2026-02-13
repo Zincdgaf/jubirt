@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ourrrr Shorttt Recapp!🫶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="violet-bg">
+
+<div class="corner tl">🫶💜🌷</div>
+<div class="corner tr">🌷💜🫶</div>
+<div class="corner bl">💜💖🫶</div>
+<div class="corner br">🫶💖💜</div>
+
+<a href="index.html" class="back-btn">← Back</a>
+
+<div class="video-screen framed">
+  <h1>Our Love Story 🎥</h1>
+  <video id="loveVideo" controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+  <p class="hint">Watchhh untilll theee enddd pooo myloveee!</p>
+</div>
+
+<script>
+  const video = document.getElementById("loveVideo");
+  video.onended = function () {
+    window.location.href = "letter.html";
+  };
+</script>
+</body>
+</html>
+
